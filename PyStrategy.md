@@ -60,6 +60,9 @@ def AddVMDL1Updates(self, rowName: str,
 
 A custom floating-point data update (e.g., an indicator), delivered via the `OnCustomUpdate(self, update)` callback.
 
+> [!NOTE]  
+> MarketData and Execution latencies are not applied to MDCustomUpdate and MDCustomMultipleUpdate
+
 ```c
 MDCustomUpdate:
     Int64 EventTimestamp //timestamp of the event update is registered by the user
