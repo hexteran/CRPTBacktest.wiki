@@ -102,7 +102,7 @@ def AddVMDL1Updates(self, rowName: str,
 
 ## Defining Strategy
 
-To create a new strategy, create define new class and inherit from PyStrategy.Strategy
+To create a new strategy, define new class and inherit from PyStrategy.Strategy
 
 ```python
 class HelloWorldStrategy(PyStrategy.Strategy):
