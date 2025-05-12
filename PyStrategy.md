@@ -178,3 +178,6 @@ def GetFilledOrders(self)
 
 Besides, you can retrieve all orders as a list of `PyStrategy.Order` objects through `PyStrategy.Strategy.order`
 
+## Putting it all together
+
+You can find a notebook with examples just [here](https://github.com/hexteran/CRPTBacktest/blob/main/examples/python/SamplePythonStrategies.ipynb)
